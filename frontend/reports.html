@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ERP Analytical Reports</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<h1>ERP Analytical Reports</h1>
+
+<nav>
+    <a href="index.html">Dashboard</a> |
+    <a href="transactions.html">Transactions</a>
+</nav>
+
+<hr>
+
+<label><strong>Select Report:</strong></label>
+<select id="reportSelect">
+    <option value="">-- Select Report --</option>
+    <option value="mom_growth">Month-over-Month Revenue Growth</option>
+    <option value="yoy_growth">Year-over-Year Revenue Growth</option>
+    <option value="top_products">Top Products per Category</option>
+    <option value="salesperson_rank">Salesperson Performance Ranking</option>
+    <option value="inventory_aging">Inventory Stock Aging</option>
+    <option value="purchase_frequency">Customer Purchase Frequency</option>
+    <option value="running_total">Running Total of Revenue</option>
+</select>
+
+<button onclick="loadAnalyticalReport()">Load Report</button>
+
+<div id="reportResult" class="result-box"></div>
+
+<script src="script.js"></script>
+</div>
+</body>
+</html>

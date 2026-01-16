@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ERP Transactions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<h1>ERP Transactions</h1>
+
+<nav>
+    <a href="index.html">Dashboard</a> |
+    <a href="reports.html">Reports</a>
+</nav>
+
+<hr>
+
+<label><strong>Select Transaction:</strong></label>
+<select id="transactionSelect" onchange="loadTransactionForm()">
+    <option value="">-- Select --</option>
+
+    <optgroup label="Create / Update">
+        <option value="update_price">Update Product Price</option>
+        <option value="reorder_inventory">Reorder Inventory</option>
+        <option value="cancel_order">Cancel Sales Order</option>
+        <option value="deactivate_product">Deactivate Product</option>
+    </optgroup>
+
+    <optgroup label="Read (Single Row)">
+        <option value="customer_last_purchase">Customer Last Purchase</option>
+        <option value="employee_performance">Employee Sales Performance</option>
+    </optgroup>
+
+    <optgroup label="Read (Multi Row)">
+        <option value="supplier_summary">Supplier Purchase Summary</option>
+        <option value="inventory_reorder_plan">Inventory Reorder Plan</option>
+    </optgroup>
+</select>
+
+<div id="transactionForm" class="form-box"></div>
+<div id="transactionResult" class="result-box"></div>
+
+<script src="script.js"></script>
+</div>
+</body>
+</html>
