@@ -234,3 +234,14 @@ Open directly in browser:
 bash
 Copy code
 frontend/index.html
+```
+
+---
+
+© 2026 Piyush Anil Patil. All rights reserved.
+
+This project is created for educational and portfolio purposes.
+Unauthorized copying, redistribution, or commercial use without permission is prohibited.
+
+
+
